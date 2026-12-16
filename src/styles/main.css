@@ -1,0 +1,32 @@
+/* Энэ бол аппын бүх хэсэгт хэрэглэгдэх дүрмүүдийг агуулсан CSS загварын файл.
+   Эдгээр дүрэмд нэрийн угтвар (prefix) ашиглаагүй. */
+
+/* class="container" - Элементийг цонхны дээд, доод болон хажуу талаас
+                       зайтай байлгах захын зай (margin) тохируулна. */
+
+.container {
+  padding: 40px 10px;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.toolbar {
+  align-items: center;
+  display: flex;
+  gap: 15px;
+  padding: 15px;
+  background-color: #1e293b;
+}
+
+.toolbar a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  background-color: #334155;
+}
+
+.toolbar a:hover {
+  background-color: #475569;
+}

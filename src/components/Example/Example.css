@@ -1,0 +1,44 @@
+/**
+ * Example компонентын CSS.
+ *
+ * CSS-ийн классын нэрс бүхэлдээ нэг нэрийн талбарт (global name space) байдаг
+ * тул классын нэрэнд аппын болон компонентын нэрийг оруулсан нэрийн зохицол
+ * хэрэглэнэ. Ингэснээр таны ашиглах бусад загварын файлын нэрстэй давхцахгүй.
+ */
+
+.icsi301-example-code {
+  font-family: Courier New, monospace;
+  line-height: 1.3;
+  padding: 20px;
+  display: inline-block;
+  box-sizing: border-box;
+  background: #f4f4f4;
+  width: 100%;
+  overflow-x: auto;
+}
+
+.icsi301-example-output {
+  padding: 10px;
+  border: 1px dashed #722b00;
+  display: inline-block;
+  box-sizing: border-box;
+}
+
+.icsi301-code-name {
+  font-family: Courier New, monospace;
+}
+
+.motto-update {
+  padding: 20px;
+  margin: 20px;
+  background-color: rgb(80, 192, 226);
+  border-radius: 10px;
+  font-family: 'Courier New', Courier, monospace;
+  font-style: italic;
+  color: #ffffff;
+}
+
+.motto-update input{
+  padding: 8px;
+  margin-top: 10px;
+}

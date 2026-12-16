@@ -1,0 +1,19 @@
+/**
+ * ICSI301 Төсөл 4, Даалгавар 2-ын CitiesProvinces компонентын CSS.
+ *
+ * CSS-ийн классын нэрс бүхэлдээ нэг нэрийн талбарт (global name space) байдаг
+ * тул энд "icsi301-cities-provinces-" гэж эхэлсэн нэр хэрэглэнэ.
+ */
+
+
+ icsi301-cities-provinces-
+
+ ul {
+    display: block;
+    padding-left: 30px;
+ }
+
+ li {
+    display: list-item;
+    margin-bottom: 5px;
+ }
